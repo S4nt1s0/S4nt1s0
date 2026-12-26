@@ -17,7 +17,7 @@ exercises. I also test LLM integrations and MCP servers, and build Python tools 
 - **OSCP** - OffSec Certified Professional
 - **CRTO** - Certified Red Team Operator
 - **BSCP** - Burp Suite Certified Practitioner
-- **AzRTE** - HackTricks
+- **AzRTE** - Azure Red Team Expert
 - **eWPTXv2** - Web Application Penetration Tester eXtreme
 
 ## Education
