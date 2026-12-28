@@ -33,3 +33,7 @@ anything. It treats offers and web pages as untrusted input: see its
 
 **[portswigger-academy-notes](https://github.com/S4nt1s0/portswigger-academy-notes)** - Unofficial cheat sheets on web
 vulnerabilities, from SQL injection to MCP servers: detection, minimal payloads, false positives and fixes.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/javier-diaz-santiso)
