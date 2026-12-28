@@ -25,8 +25,11 @@ exercises. I also test LLM integrations and MCP servers, and build Python tools 
 - Master of Science in Cybersecurity
 - Bachelor of Engineering in Computer Science
 
-## Project
+## Projects
 
 **[grounded-cv](https://github.com/S4nt1s0/grounded-cv)** - Adapts a CV to a job offer with Claude Code, without inventing
 anything. It treats offers and web pages as untrusted input: see its
 [security measures and their limits](https://github.com/S4nt1s0/grounded-cv#security).
+
+**[portswigger-academy-notes](https://github.com/S4nt1s0/portswigger-academy-notes)** - Unofficial cheat sheets on web
+vulnerabilities, from SQL injection to MCP servers: detection, minimal payloads, false positives and fixes.
